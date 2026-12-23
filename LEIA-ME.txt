@@ -1,0 +1,1 @@
+Extraia todo o ZIP e abra index.html no navegador. Mantenha style.css, app.js e a pasta assets junto ao HTML. O agendamento prepara uma mensagem para o WhatsApp (53) 99707-3648 e depende de confirmação. Para hospedar, envie todos esses arquivos ao seu provedor.
